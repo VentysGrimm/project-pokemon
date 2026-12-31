@@ -89,6 +89,8 @@ The two exterior maps are the first Porymap authoring targets. Interior maps fol
 7. Build the ROM and test spawn, movement, transitions, collision, save/load and return warps.
 8. Commit in small steps on `development/solaria-foundation`; never modify `legacy-backup`.
 
-## Validation still required
+## Validation status
 
-The reported Porymap version is recorded. The developer has not yet explicitly confirmed that existing Hoenn maps open and render correctly in this local installation, nor confirmed the active local Git branch and working-tree status. Confirm these before authoring or committing map assets.
+- **Porymap compatibility:** Confirmed by the developer on 2026-12-31. Existing Hoenn maps open and render correctly in Porymap 6.3.1 (`6c0da124`) with Qt 6.9.0 (x86_64).
+- **Local Git state:** The active local branch and working-tree status have not yet been confirmed. Verify that the local checkout is on `development/solaria-foundation` and that the working tree is clean before authoring or committing map assets.
+

@@ -15,9 +15,9 @@
 - The regional layout must leave room for optional subregions and later expansion.
 - The Journey and Team story paths should use the same underlying world map where possible, with alternate access, events, dialogue, and missions rather than maintaining two separate continents.
 
-## 2. Starting location: Madagascar-equivalent island city
+## 2. Starting location: Tsingy Spire City
 
-The opening location is anchored to the real-world map position of Madagascar in the Indian Ocean, west of the Australia-inspired Solaria mainland. Represent this as a substantial island and a major city, rather than shrinking the opening into a rural village.
+The opening location is anchored to the real-world map position of Madagascar in the Indian Ocean, west of the Australia-inspired Solaria mainland. The major city on this island is officially named **Tsingy Spire City**. Represent it as a substantial island metropolis, not a rural village.
 
 ### Starting city design requirements
 - The city is large enough to feel like a regional capital or major commercial center, with multiple distinct districts and several explorable city maps.
@@ -26,7 +26,7 @@ The opening location is anchored to the real-world map position of Madagascar in
 - Give the city a clear waterfront/harbor identity because of its island setting and its relationship to the Solaria mainland.
 - The city should connect to the mainland through a deliberate travel gate, such as a ferry or other story-controlled transport.
 - Early exploration should remain accessible and paced for a first-time player despite the city's scale. Use district gates and story events to guide the player without making the city feel artificially empty.
-- The city name, district names, exact map count, and transport method remain undecided.
+- District names, exact map count, and transport method remain undecided.
 
 ### Opening progression
 1. Begin in the starting city, not on a rural route.
@@ -113,7 +113,7 @@ The current repository uses:
 A valid new map requires more than a JSON metadata file. Layout binaries must be generated/edited with the supported map workflow, and every referenced ID, tileset, script, map group, map section, and connection must resolve. The first implementation should be authored and checked in Porymap, then compiled before more maps are added.
 
 ## 9. Decisions required before map implementation
-- [ ] Name the starting island and its major city.
+- [ ] Name the starting island; its major city is Tsingy Spire City.
 - [ ] Define the city's districts and approximate number of individual maps.
 - [ ] Confirm the exact harbor/mainland travel method and opening unlock.
 - [ ] Confirm the macro placement of the four biomes around the continent.

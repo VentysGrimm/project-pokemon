@@ -6,6 +6,7 @@
 
 ## 1. Design constraints
 - Solaria is a large, Australia-inspired landmass.
+- **The game begins in a major city positioned at the Madagascar-equivalent location on the world map.** This is a large urban starting hub, not a small starting town.
 - The first playable region contains four core biomes: Desert, Jungle, Volcanic Wastelands, and Monsoon Wetlands.
 - The main campaign supports eight Gym Badges.
 - The world should feel interconnected rather than like four isolated biome zones.
@@ -14,12 +15,36 @@
 - The regional layout must leave room for optional subregions and later expansion.
 - The Journey and Team story paths should use the same underlying world map where possible, with alternate access, events, dialogue, and missions rather than maintaining two separate continents.
 
-## 2. Proposed macro-geography
+## 2. Starting location: Madagascar-equivalent island city
+
+The opening location is anchored to the real-world map position of Madagascar in the Indian Ocean, west of the Australia-inspired Solaria mainland. Represent this as a substantial island and a major city, rather than shrinking the opening into a rural village.
+
+### Starting city design requirements
+- The city is large enough to feel like a regional capital or major commercial center, with multiple distinct districts and several explorable city maps.
+- The player begins inside the city. The first playable sequence should establish the urban environment, introduce the rival and key institutions, and lead into the Journey-versus-Team decision.
+- Include essential early-game services in a readable central district: Pokémon Center, Poké Mart, residential area, public transport or harbor access, and the player's initial home or equivalent starting point.
+- Give the city a clear waterfront/harbor identity because of its island setting and its relationship to the Solaria mainland.
+- The city should connect to the mainland through a deliberate travel gate, such as a ferry or other story-controlled transport.
+- Early exploration should remain accessible and paced for a first-time player despite the city's scale. Use district gates and story events to guide the player without making the city feel artificially empty.
+- The city name, district names, exact map count, and transport method remain undecided.
+
+### Opening progression
+1. Begin in the starting city, not on a rural route.
+2. Introduce the player's home life and the city's everyday activity.
+3. Establish the rival and the early story conflict.
+4. Present the Journey-versus-Team choice as a major player decision.
+5. Unlock the first outbound route or harbor connection after the opening sequence.
+6. Move the player toward the first mainland biome and the first Gym chapter.
+
+The first mainland biome and the exact badge order remain open design decisions; the starting city location does not force the first Gym to be in the Desert.
+
+## 3. Proposed macro-geography
 
 The following is a planning arrangement only. It deliberately avoids assigning final map coordinates or town names before the route graph and level curve are approved.
 
 | Region zone | Primary biome | Secondary features | Intended gameplay identity |
 |---|---|---|---|
+| Starting island | Urban/coastal | Major harbor, waterfront, residential and commercial districts, surrounding coastal routes | Opening hub, player introduction, rival setup, Journey/Team decision, mainland gateway |
 | Arid interior | Desert | Red-rock ranges, oasis chains, fossil beds, ancient ruins | Early-to-mid exploration, sand and dry-lightning conditions, ancient evolution lore |
 | Green heartland | Jungle | Canopy forests, rivers, overgrown temples, hidden settlements | Dense branching routes, exploration tools, hidden paths, Verdant Origin research |
 | Ashen highlands | Volcanic Wastelands | Obsidian fields, lava channels, ash plains, crater settlements | Hazard routes, fire/rock encounters, Scoria Origin facilities, Mokibi's sealed location |
@@ -32,20 +57,22 @@ The four major biomes should meet through transitional routes. Avoid hard biome 
 
 A non-linear regional silhouette can still support a readable eight-badge campaign. The recommended progression is a broad loop with optional branches that reconnect:
 
-1. **Opening district:** starting settlement, introductory route, first encounter/tutorial sequence, and the Journey-versus-Team decision.
-2. **First badge region:** accessible edge of the Desert; introduces dry climate and the first visible signs of unusual Pokémon behavior.
-3. **Second badge region:** transition toward the Jungle; introduces dense-route navigation and the first Origin Energy clues.
-4. **Third badge region:** deeper Jungle; introduces exploration gates, ancient sites, and the Verdant Origin thread.
-5. **Fourth badge region:** central crossing toward the Volcanic Wastelands; raises the stakes around Halcyon and the proxy gang.
-6. **Fifth badge region:** Volcanic Wastelands; introduces heat/ash hazards and the Scoria Origin thread.
-7. **Sixth badge region:** coastal or highland transition; opens broader traversal and the main regional travel loop.
-8. **Seventh badge region:** Monsoon Wetlands; introduces flood/weather systems and the Deluge Origin thread.
-9. **Eighth badge region:** final regional approach; brings the four Origin Energy threads together before the League and climax.
+1. **Opening city:** starting island metropolis, introductory city districts, first story sequence, rival introduction, and the Journey-versus-Team decision.
+2. **Mainland arrival:** first outbound travel connection and first mainland route; introduce the first wild encounters and the region's environmental identity.
+3. **First badge region:** accessible biome edge; introduces local climate and the first visible signs of unusual Pokémon behavior.
+4. **Second badge region:** transition toward a neighboring biome; introduces denser route navigation and the first Origin Energy clues.
+5. **Third badge region:** deeper biome exploration; introduces ancient sites and the first major Origin thread.
+6. **Fourth badge region:** central crossing toward the Volcanic Wastelands; raises the stakes around Halcyon and Team Lockout.
+7. **Fifth badge region:** Volcanic Wastelands; introduces heat/ash hazards and the Scoria Origin thread.
+8. **Sixth badge region:** coastal or highland transition; opens broader traversal and the main regional travel loop.
+9. **Seventh badge region:** Monsoon Wetlands; introduces flood/weather systems and the Deluge Origin thread.
+10. **Eighth badge region:** final regional approach; brings the four Origin Energy threads together before the League and climax.
 
 This is a pacing proposal, not a locked Gym-type or town assignment. Gym types, leaders, town names, route numbers, and exact level bands remain undecided.
 
 ## 4. World connectivity rules
 - Every required Gym should be reachable through the main campaign without optional legendary content.
+- The starting island must have a clear, reliable connection to the mainland, with travel availability controlled by opening-story progression.
 - Each major biome should have at least one primary route chain and one optional exploration branch.
 - Use caves, passes, river crossings, bridges, ferries, and coastal paths to connect zones.
 - Traversal upgrades should open shortcuts and optional areas without making earlier routes obsolete.
@@ -67,12 +94,13 @@ Build the world as a sequence of map clusters rather than attempting the whole c
 
 | Work unit | Scope | Completion gate |
 |---|---|---|
-| A. Starting cluster | Starting settlement, first route, first encounter area, opening story location | Player can start, receive the first Pokémon, exit and re-enter, and save/load safely |
-| B. First biome cluster | First Gym town, adjacent routes, first field landmark | Route connections and progression gates work in-game |
-| C. Jungle cluster | Jungle town, canopy/river routes, first Origin site | Tileset and traversal tests pass |
-| D. Volcanic cluster | Wasteland settlement, hazard routes, sealed legendary approach | Hazard rules and story gates pass |
-| E. Wetland cluster | Wetland settlement, flood routes, Origin site | Weather and water traversal tests pass |
-| F. League and late-game | Eighth Gym approach, League complex, postgame access | Full badge progression and endgame access pass |
+| A. Starting city cluster | Several city districts, player home, service district, harbor, opening story locations | Player can start in the city, complete opening choice, access services, leave and return, and save/load safely |
+| B. Mainland arrival cluster | Arrival port, first route, first encounter area, first field landmark | Travel connection and progression gates work in-game |
+| C. First biome cluster | First Gym town, adjacent routes, first Origin site | Route connections and progression gates work in-game |
+| D. Jungle cluster | Jungle town, canopy/river routes, first Origin site | Tileset and traversal tests pass |
+| E. Volcanic cluster | Wasteland settlement, hazard routes, sealed legendary approach | Hazard rules and story gates pass |
+| F. Wetland cluster | Wetland settlement, flood routes, Origin site | Weather and water traversal tests pass |
+| G. League and late-game | Eighth Gym approach, League complex, postgame access | Full badge progression and endgame access pass |
 
 ## 7. Porymap and engine implementation notes
 The current repository uses:
@@ -85,6 +113,9 @@ The current repository uses:
 A valid new map requires more than a JSON metadata file. Layout binaries must be generated/edited with the supported map workflow, and every referenced ID, tileset, script, map group, map section, and connection must resolve. The first implementation should be authored and checked in Porymap, then compiled before more maps are added.
 
 ## 8. Decisions required before map implementation
+- [ ] Name the starting island and its major city.
+- [ ] Define the city's districts and approximate number of individual maps.
+- [ ] Confirm the exact harbor/mainland travel method and opening unlock.
 - [ ] Confirm the macro placement of the four biomes around the continent.
 - [ ] Choose the starting settlement and its biome/transition zone.
 - [ ] Name the eight Gym towns and determine the Gym order.

@@ -1,7 +1,8 @@
-# Solaria Starting Metropolis — Porymap Prototype Specification
+# Tsingy Spire City — Porymap Prototype Specification
 
 **Status:** First implementation specification; district names and exact geometry remain provisional.  
 **Target:** Existing pokeemerald-expansion project in this repository.  
+**Official city name:** Tsingy Spire City.  
 **Design anchor:** The starting city occupies the Madagascar-equivalent island position in the Indian Ocean, west of the Australia-inspired Solaria mainland. It is a major city, not a village.
 
 ## 1. Prototype objective
@@ -23,7 +24,7 @@ The metropolis is planned as a collection of connected exterior maps rather than
 | Research & Civic Campus | Halcyon-facing public institution and later story access | Phase 3 |
 | Outer Ring / Coastal Promenade | Scenic boundary, city approaches, optional shops and side activities | Phase 4 |
 
-These are functional district labels, not approved in-world names. The city name and district names are intentionally not invented as canon.
+These are functional district labels; district names remain provisional. Tsingy Spire City is the approved city name.
 
 ## 3. First playable map cluster
 

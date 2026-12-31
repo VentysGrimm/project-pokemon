@@ -1,38 +1,70 @@
 {
   "project": "Solaria",
   "map_pair": "starter_home",
-  "tile_dimensions": {"width": 12, "height": 10},
+  "tile_dimensions": { "width": 12, "height": 10 },
   "engine": "pokeemerald",
-  "style": "Tropical Solaria, using existing Emerald GBA tilesets",
+  "style": "Tropical Solaria using the existing Emerald GBA interior graphics",
+  "reference_map": "LittlerootTown_BrendansHouse_1F",
   "tilesets": {
     "primary": "gTileset_Building",
-    "secondary": "TBD after inspecting the building interior metatile sheet in Porymap"
+    "secondary": "gTileset_BrendansMaysHouse",
+    "verification": "Both are the exact tilesets assigned to the existing Brendan/Mays house layouts in data/layouts/layouts.json."
   },
   "floors": {
     "ground": {
       "map_name": "SolariaStarterHome_1F",
-      "purpose": "Family living space and entry",
-      "zones": [
-        "South edge: front entrance and clear arrival space",
-        "West: living area with sofa and television",
-        "East: compact kitchen counter and table",
-        "North-east: staircase landing to upper floor",
-        "Keep a continuous walkable route from entrance to stairs"
+      "purpose": "Family living space and entrance",
+      "grid": [
+        "WWWWWWWWWWWW",
+        "WLLLLLLKKKWW",
+        "WLLLLLLKKKWW",
+        "WLLLLLFFFKWW",
+        "WLLLFFFTTTWW",
+        "WLLLFFFFFKWW",
+        "WLLLLFFFFKWW",
+        "WFFFFSSFFFFW",
+        "WFFFFSSFFFFW",
+        "WWWWDDWWWWWW"
       ],
-      "warp": {"position": [10, 8], "destination": "SolariaStarterHome_2F", "destination_warp_id": 0}
+      "warp": {
+        "position": [5, 8],
+        "destination": "SolariaStarterHome_2F",
+        "destination_warp_id": 0
+      }
     },
     "upper": {
       "map_name": "SolariaStarterHome_2F",
       "purpose": "Player bedroom and personal space",
-      "zones": [
-        "North-west: bed",
-        "North-east: desk and PC",
-        "East wall: storage and tropical decorations",
-        "South-east: staircase landing to ground floor",
-        "Keep the center open for movement"
+      "grid": [
+        "WWWWWWWWWWWW",
+        "WBBBBBPPPPWW",
+        "WBBBBBPPPPWW",
+        "WBBBBBFFFFWW",
+        "WCCCCCFFFFWW",
+        "WCCCCCFFFFWW",
+        "WFFFFFFFFFWW",
+        "WFFFFSSFFFFW",
+        "WFFFFSSFFFFW",
+        "WWWWWWWWWWWW"
       ],
-      "warp": {"position": [10, 8], "destination": "SolariaStarterHome_1F", "destination_warp_id": 0}
+      "warp": {
+        "position": [5, 8],
+        "destination": "SolariaStarterHome_1F",
+        "destination_warp_id": 0
+      }
     }
   },
-  "implementation_note": "This is the first layout specification. Do not assign numeric metatile IDs until the selected tileset's metatile sheet and existing house layouts have been inspected in Porymap."
+  "legend": {
+    "W": "perimeter wall",
+    "F": "walkable interior floor",
+    "D": "front door threshold",
+    "S": "staircase",
+    "L": "living-room furnishing zone",
+    "K": "kitchen furnishing zone",
+    "T": "table",
+    "B": "bed",
+    "P": "desk and PC",
+    "C": "cabinet and decoration"
+  },
+  "implementation_note": "Semantic grid only. Numeric metatile IDs and Porymap map.bin files are not generated until the selected tileset's metatile definitions are decoded and checked against the graphics in Porymap."
 }

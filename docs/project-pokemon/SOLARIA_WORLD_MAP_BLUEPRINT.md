@@ -53,7 +53,7 @@ The following is a planning arrangement only. It deliberately avoids assigning f
 
 The four major biomes should meet through transitional routes. Avoid hard biome borders where a river valley, foothills, scrubland, or coastal plain would create a more natural transition.
 
-## 3. Progression structure
+## 4. Progression structure
 
 A non-linear regional silhouette can still support a readable eight-badge campaign. The recommended progression is a broad loop with optional branches that reconnect:
 
@@ -70,7 +70,7 @@ A non-linear regional silhouette can still support a readable eight-badge campai
 
 This is a pacing proposal, not a locked Gym-type or town assignment. Gym types, leaders, town names, route numbers, and exact level bands remain undecided.
 
-## 4. World connectivity rules
+## 5. World connectivity rules
 - Every required Gym should be reachable through the main campaign without optional legendary content.
 - The starting island must have a clear, reliable connection to the mainland, with travel availability controlled by opening-story progression.
 - Each major biome should have at least one primary route chain and one optional exploration branch.
@@ -81,7 +81,7 @@ This is a pacing proposal, not a locked Gym-type or town assignment. Gym types, 
 - Avoid long mandatory stretches with no healing, exits, or clear landmarks.
 - Each Origin Energy facility should be a distinct story location, not simply a reskinned dungeon.
 
-## 5. Story placement principles
+## 6. Story placement principles
 - Halcyon Trust should be visible early as a credible humanitarian presence.
 - Team Lockout should be encountered as a visible disruptive faction opposing the Gym/Elite Four structure; its anti-League objective must remain distinct from Halcyon's hidden agenda.
 - Halcyon's Origin Institute facilities should appear as legitimate research or conservation sites before their true purpose is exposed.
@@ -89,7 +89,7 @@ This is a pacing proposal, not a locked Gym-type or town assignment. Gym types, 
 - Mokibi's sealed volcanic location should be foreshadowed before the player can reach or free it.
 - The final regional crisis should connect all four Origin Energy sites and the wider control network.
 
-## 6. Proposed mapping work units
+## 7. Proposed mapping work units
 Build the world as a sequence of map clusters rather than attempting the whole continent at once:
 
 | Work unit | Scope | Completion gate |
@@ -102,7 +102,7 @@ Build the world as a sequence of map clusters rather than attempting the whole c
 | F. Wetland cluster | Wetland settlement, flood routes, Origin site | Weather and water traversal tests pass |
 | G. League and late-game | Eighth Gym approach, League complex, postgame access | Full badge progression and endgame access pass |
 
-## 7. Porymap and engine implementation notes
+## 8. Porymap and engine implementation notes
 The current repository uses:
 - `data/maps/map_groups.json` to define map groups and map membership.
 - `data/maps/<MapName>/map.json` for map metadata, connections, warps, object events, coordinate events, and background events.
@@ -112,7 +112,7 @@ The current repository uses:
 
 A valid new map requires more than a JSON metadata file. Layout binaries must be generated/edited with the supported map workflow, and every referenced ID, tileset, script, map group, map section, and connection must resolve. The first implementation should be authored and checked in Porymap, then compiled before more maps are added.
 
-## 8. Decisions required before map implementation
+## 9. Decisions required before map implementation
 - [ ] Name the starting island and its major city.
 - [ ] Define the city's districts and approximate number of individual maps.
 - [ ] Confirm the exact harbor/mainland travel method and opening unlock.

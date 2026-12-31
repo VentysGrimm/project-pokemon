@@ -1,0 +1,12 @@
+#ifndef GUARD_CONSTANTS_BATTLE_SPECIAL_H
+#define GUARD_CONSTANTS_BATTLE_SPECIAL_H
+
+// Ids for special multi battle types
+enum MultiBattleType
+{
+    MULTI_BATTLE_2_VS_2,
+    MULTI_BATTLE_2_VS_WILD,
+    MULTI_BATTLE_2_VS_1
+};
+
+#endif // GUARD_CONSTANTS_BATTLE_SPECIAL_H

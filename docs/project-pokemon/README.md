@@ -5,6 +5,7 @@ This directory consolidates the Solaria game-design material and ROM-hacking pla
 ## Documents
 - [Solaria Region Master Design](SOLARIA_MASTER.md) — region identity, biomes, journey structure, story, mechanics, legendary framework, and endgame.
 - [Solaria World Map Blueprint](SOLARIA_WORLD_MAP_BLUEPRINT.md) — proposed macro-geography, eight-badge progression, route connectivity, and map implementation requirements.
+- [Solaria Starting Metropolis Prototype](SOLARIA_STARTING_METROPOLIS_PROTOTYPE.md) — first playable city-cluster architecture, Porymap phases, story hooks, and acceptance checklist.
 - [Pokémon Concepts and Art Direction](POKEMON_CONCEPTS.md) — named Pokémon, evolution lines, typings, visual direction, and continuity notes.
 - [ROM-Hack Development Plan](ROM_HACK_DEVELOPMENT.md) — current engine decision, Git workflow, staged implementation, technical inventory, and development risks.
 - [Conversation Archive and Coverage](CHAT_ARCHIVE_STATUS.md) — source inventory, known conversation threads, and limits of this compilation.

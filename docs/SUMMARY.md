@@ -2,6 +2,11 @@
 
 - [README](./README.md)
 - [FEATURES](./FEATURES.md)
+- [Project Pokémon — Solaria Game Documentation](project-pokemon/README.md)
+    - [Solaria Region Master Design](project-pokemon/SOLARIA_MASTER.md)
+    - [Pokémon Concepts and Art Direction](project-pokemon/POKEMON_CONCEPTS.md)
+    - [ROM-Hack Development Plan](project-pokemon/ROM_HACK_DEVELOPMENT.md)
+    - [Conversation Archive and Coverage](project-pokemon/CHAT_ARCHIVE_STATUS.md)
 - [Installation](./INSTALL.md)
     - [Setting up WSL1 (Legacy Portion)](./legacy_WSL1_INSTALL.md)
     - [ChromeOS](./install/chromeos/CHROME_OS.md)

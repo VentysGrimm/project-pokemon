@@ -121,3 +121,43 @@ The “Fawn Character Design” reference established a clean character-design-s
 - GBA-inspired pixel-art direction for the game, with a distinct original project style.
 
 The project conversations requested sprite images for the designed Pokémon as well as concept art. The available text does not establish exact sprite canvas sizes, animation frames, palette limits, or export conventions; those should be formalized in the art pipeline rather than guessed.
+
+
+## 10. Fire-Bringer evolution line — expanded design record
+
+The Fire-Bringer line is a three-stage, non-animal ember-spirit evolution. Its narrative arc moves from a playful thief carrying a stolen flame, through an agile smoke trickster, to a mythic protector who shares sacred fire. Preserve the charcoal/obsidian material language and glowing ember seams across all stages. The creatures should remain Pokémon-like and clearly non-animal.
+
+### Promyte — The Ember Thief Pokémon
+- **Type:** Fire
+- **Stage:** First / base form
+- **Body:** A small ember sprite with a tiny charcoal-black body split by glowing orange cracks. Its head is round and mask-like, with bright eyes and a mischievous expression. Oversized hands are prominent relative to its body.
+- **Palette:** Charcoal black, orange, red, and faint gold.
+- **Signature motif:** A small flame floats between its palms. Promyte tries to hide this stolen flame behind its back or inside its chest.
+- **Personality:** Sneaky, clever, rebellious, playful, and slightly guilty. It stole something important but wants to share it.
+- **Design read:** A living spark wrapped in ash; cute and expressive without being based on an animal.
+
+### Cindruse — The Smoke Trickster Pokémon
+- **Type:** Fire
+- **Stage:** Middle evolution
+- **Body:** Taller and more agile than Promyte, with a slender, impish, mythic trickster silhouette. It is not human. Its body resembles cooled volcanic glass with glowing seams underneath.
+- **Palette:** Black, orange, and smoky gray.
+- **Features:** Smoke curls from its shoulders like a scarf. Its hands burn brighter than the rest of its body and can shape fire into small tools, torches, or decoys. Sharper eyes give it a clever, rebellious expression.
+- **Personality:** Defiant, clever, and dramatic. Its quick, theatrical gestures make it seem as though it is always planning a trick.
+- **Design read:** The “teen rebel” stage—more sophisticated and mischievous than Promyte, but not yet grand or heroic.
+
+### Pyrotheus — The Fire-Bringer Pokémon
+- **Type:** Fire/Psychic
+- **Stage:** Final evolution
+- **Body:** A powerful, heroic volcanic fire spirit made from charcoal, volcanic glass, smoke, and living flame. Tall and imposing but still Pokémon-like, with a broad chest, long glowing arms, clawed ember hands, and a carved obsidian-mask face.
+- **Palette:** Black, gold, orange, crimson, and violet-blue flame.
+- **Features:** A ring of smoke and golden fire floats behind its head like a sun-halo. Its flames are controlled and almost sacred, not wild or animalistic. Purple-blue psychic fire burns in its palms.
+- **Mythic role:** It stole fire from the heavens and now uses it to protect people and Pokémon. Its psychic fire allows it to perceive possible futures through smoke and flame.
+- **Personality:** Proud, generous, rebellious, and protective.
+- **Signature pose:** Standing with one burning hand raised, as if offering flame to the world.
+- **Design read:** A sacred fire-bringer and protector, not simply a creature covered in flames.
+
+### Art and sprite production notes
+- The requested concept-art presentation should follow the clean character-design-sheet format established in the project conversation titled “Fawn Character Design”: readable silhouette, clear color groupings, restrained detail, and feature-led presentation.
+- Sprite-style images were requested for each of the three Pokémon. The conversation does not establish final sprite dimensions, animation frames, palette limits, or export formats.
+- The generated concept-art and sprite images are not embedded in this Markdown record or committed as binary assets here. They must be separately added to the repository when the source image files are available.
+- Earlier short-form design prompts described Promyte as a small ember sprite, Cindruse as a slender ember spirit with glowing fire-hands and a smoke scarf, and Pyrotheus as a heroic volcanic fire spirit with a sun-halo. The expanded descriptions above supersede those abbreviated summaries where more detail is provided.

@@ -20,7 +20,7 @@ Solaria is planned as a large Australia-like landmass with room for additional s
 Additional regions may be added as the map is developed. The map, route order, town list, and level curve remain to be prototyped.
 
 ### Starting metropolis
-The opening city is **Tsingy Spire City**, a major metropolis on an island positioned at the Madagascar-equivalent location in the Indian Ocean, west of the Solaria mainland. It is the player's starting location and the first major urban hub. Its district layout, city map count, and harbor connection are being developed in the Porymap prototype.
+The opening city is **Lemuria City**, a major metropolis on an island positioned at the Madagascar-equivalent location in the Indian Ocean, west of the Solaria mainland. It is the player's starting location and the first major urban hub. Its district layout, city map count, and harbor connection are being developed in the Porymap prototype.
 
 ## 3. Journey structure and player choice
 The foundation remains a familiar Pokémon journey with **eight Gym Badges**. A major planned choice occurs near the beginning: the player chooses between a traditional **Journey** path and a **Team** path that joins the planned gang.

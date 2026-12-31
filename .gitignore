@@ -73,3 +73,14 @@ __pycache__
 memory
 # Visual Studio local files
 .vs/
+*.user
+*.suo
+
+# Build outputs
+build/
+*.o
+*.d
+
+# Temporary files
+*.tmp
+*.log

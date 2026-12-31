@@ -69,3 +69,17 @@ To complete a true archive, export or provide the remaining Project Pokémon con
 | ROM base | Existing uncertain starting point considered | Fresh Emerald Expansion base selected as the preferred direction |
 
 These are continuity notes, not a claim that every name or system is permanently locked.
+
+
+### Fire-Bringer Pokémon concept-art thread — Promyte, Cindruse, and Pyrotheus
+This conversation developed the three-stage Fire-Bringer evolution line and requested concept art in the clean character-sheet presentation associated with “Fawn Character Design.” It also requested sprite-style images for each Pokémon and asked that the concept art be saved into the project repository.
+
+Recorded design progression:
+- **Promyte — The Ember Thief Pokémon (Fire):** A small, non-animal ember sprite with a round mask-like head, charcoal body, glowing orange cracks, oversized hands, and a stolen flame it tries to hide. Its personality is sneaky, clever, rebellious, playful, and slightly guilty; it wants to share the flame despite having stolen it.
+- **Cindruse — The Smoke Trickster Pokémon (Fire):** A taller, slender, agile ember spirit made of cooled volcanic-glass-like material with glowing seams. Smoke forms a scarf around its shoulders; its bright fire-hands shape tools, torches, and decoys. It is defiant, clever, and theatrical.
+- **Pyrotheus — The Fire-Bringer Pokémon (Fire/Psychic):** The heroic mythic final form, with a broad chest, glowing arms, clawed ember hands, an obsidian-mask face, and a smoke-and-gold-fire sun-halo. Violet-blue psychic flame signals its smoke-and-fire divination. It stole sacred fire from the heavens and now offers it to protect people and Pokémon.
+
+The conversation also requested sprite images for each form. A later request to save the concept art into the repository was not completed at that time because the document-generation attempt failed. This compilation records the designs in POKEMON_CONCEPTS.md; generated image files were not available as verified repository assets during this update, so no binary artwork is claimed as committed.
+
+### Scope and fidelity
+The visible conversation included several repeated image-generation requests and retries for Promyte, Cindruse, and Pyrotheus. The archived material preserves the final detailed design briefs and the meaningful progression decisions rather than treating failed or blank image-generation turns as additional design decisions. This is a structured summary, not a verbatim transcript.

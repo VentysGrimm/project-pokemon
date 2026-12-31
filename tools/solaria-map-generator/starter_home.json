@@ -1,0 +1,38 @@
+{
+  "project": "Solaria",
+  "map_pair": "starter_home",
+  "tile_dimensions": {"width": 12, "height": 10},
+  "engine": "pokeemerald",
+  "style": "Tropical Solaria, using existing Emerald GBA tilesets",
+  "tilesets": {
+    "primary": "gTileset_Building",
+    "secondary": "TBD after inspecting the building interior metatile sheet in Porymap"
+  },
+  "floors": {
+    "ground": {
+      "map_name": "SolariaStarterHome_1F",
+      "purpose": "Family living space and entry",
+      "zones": [
+        "South edge: front entrance and clear arrival space",
+        "West: living area with sofa and television",
+        "East: compact kitchen counter and table",
+        "North-east: staircase landing to upper floor",
+        "Keep a continuous walkable route from entrance to stairs"
+      ],
+      "warp": {"position": [10, 8], "destination": "SolariaStarterHome_2F", "destination_warp_id": 0}
+    },
+    "upper": {
+      "map_name": "SolariaStarterHome_2F",
+      "purpose": "Player bedroom and personal space",
+      "zones": [
+        "North-west: bed",
+        "North-east: desk and PC",
+        "East wall: storage and tropical decorations",
+        "South-east: staircase landing to ground floor",
+        "Keep the center open for movement"
+      ],
+      "warp": {"position": [10, 8], "destination": "SolariaStarterHome_1F", "destination_warp_id": 0}
+    }
+  },
+  "implementation_note": "This is the first layout specification. Do not assign numeric metatile IDs until the selected tileset's metatile sheet and existing house layouts have been inspected in Porymap."
+}

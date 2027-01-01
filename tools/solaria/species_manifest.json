@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "region": "Solaria",
+  "source_document": "docs/pokemon-designs/tridrop-line-chat-log.md",
+  "species": [
+    {
+      "symbol": "SPECIES_TRIDROP",
+      "name": "Tridrop",
+      "slug": "tridrop",
+      "stage": 1,
+      "types": ["WATER"],
+      "evolves_to": "SPECIES_TRITALIER",
+      "open_design_items": [
+        "evolution level or method",
+        "base stats and stat progression",
+        "abilities and hidden ability",
+        "level-up and teachable learnsets",
+        "Pokédex entry, height, and weight",
+        "encounter placement",
+        "production sprites and animations"
+      ]
+    },
+    {
+      "symbol": "SPECIES_TRITALIER",
+      "name": "Tritalier",
+      "slug": "tritalier",
+      "stage": 2,
+      "types": ["WATER"],
+      "evolves_to": "SPECIES_POSEIDUEL",
+      "open_design_items": [
+        "evolution level or method",
+        "base stats and stat progression",
+        "abilities and hidden ability",
+        "level-up and teachable learnsets",
+        "Pokédex entry, height, and weight",
+        "encounter placement",
+        "production sprites and animations"
+      ]
+    },
+    {
+      "symbol": "SPECIES_POSEIDUEL",
+      "name": "Poseiduel",
+      "slug": "poseiduel",
+      "stage": 3,
+      "types": ["WATER", "FIGHTING"],
+      "evolves_to": null,
+      "open_design_items": [
+        "base stats and stat progression",
+        "abilities and hidden ability",
+        "level-up and teachable learnsets",
+        "signature move details",
+        "Pokédex entry, height, and weight",
+        "encounter placement",
+        "production sprites and animations"
+      ]
+    }
+  ]
+}

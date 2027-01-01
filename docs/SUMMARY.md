@@ -22,6 +22,7 @@
     - [Solarian Regional Variants and Eeveelutions](Solarian_Regional_Variants_and_Eeveelutions.md)
     - [Team Lockout](Team-Lockout.md)
     - [Tridrop Evolution Line Chat Log](pokemon-designs/tridrop-line-chat-log.md)
+    - [Tridrop Evolution Line — Canonical Design](pokemon-designs/poseiduel-line.md)
     - [Verdawn Evolution Line](pokemon/verdawn-evolution-line.md)
     - [Fire Bringer Pokémon Line](project-pokemon/FIRE_BRINGER_POKEMON_LINE.md)
     - [Solaria Region Master Document](solaria-region-master-document.md)

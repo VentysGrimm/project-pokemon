@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "region": "Solaria",
-  "source_document": "docs/pokemon-designs/tridrop-line-chat-log.md",
+  "source_document": "docs/pokemon-designs/poseiduel-line.md",
   "species": [
     {
       "symbol": "SPECIES_TRIDROP",

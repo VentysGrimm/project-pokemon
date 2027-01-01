@@ -26,9 +26,7 @@ Tridrop is a small water spirit with a rounded, living-droplet body, little arms
 - **Battle flavor:** It can shape tiny water spears from splashes, but they collapse almost immediately.
 - **Design priority:** Adorable first, with a recognizable heroic identity from the beginning.
 
-<image-reference>
 ![Tridrop concept art](../images/Tridrop,%20the%20brave%20water%20spirit.png)
-</image-reference>
 
 ## 2. Tritalier — The Wave Duelist Pokémon
 

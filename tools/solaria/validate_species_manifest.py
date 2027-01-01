@@ -37,7 +37,7 @@ def audit(manifest: dict) -> tuple[list[str], list[str]]:
     seen_names: set[str] = set()
     symbols = {
         match.group(1)
-        for match in re.finditer(r"^\\s*(SPECIES_[A-Z0-9_]+)\\s*=", constants_text, re.MULTILINE)
+        for match in re.finditer(r"^\s*(SPECIES_[A-Z0-9_]+)\s*=", constants_text, re.MULTILINE)
     }
 
     for entry in manifest["species"]:
@@ -65,7 +65,7 @@ def audit(manifest: dict) -> tuple[list[str], list[str]]:
         missing: list[str] = []
         if symbol not in symbols:
             missing.append("species constant")
-        if not re.search(rf"\\[\\s*{re.escape(symbol)}\\s*\\]\\s*=", info_text):
+        if not re.search(rf"\[\s*{re.escape(symbol)}\s*\]\s*=", info_text):
             missing.append("SpeciesInfo entry")
 
         graphics_dir = ROOT / "graphics" / "pokemon" / slug
